@@ -2,7 +2,7 @@
 
 ## Tagline
 
-Smart Meeting Management Platform !!
+Workflows with a Purpose !!
 
 ## Overview
 
